@@ -21,6 +21,7 @@
 
 - [Perplexity AI](https://www.perplexity.ai/) - AI powered search tools.
 - [You.com](https://you.com/) - A search engine built on AI that provides users with a customized search experience while keeping their data 100% private.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 AI Agents
 
